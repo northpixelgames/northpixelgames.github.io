@@ -1,3 +1,1 @@
-# app-ads.txt for Northpixel (AdMob). Replace pub-0000000000000000 with your own
-# publisher ID from AdMob (Settings > Account information), then delete this comment.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-9604204942576967, DIRECT, f08c47fec0942fa0
