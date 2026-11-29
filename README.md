@@ -2,8 +2,7 @@
 
 The Northpixel website: home page, KAGE page, support page, KAGE privacy policy and app-ads.txt.
 
-Still to fill in:
-- `pub-0000000000000000` in app-ads.txt: your AdMob publisher ID (once you have AdMob)
+app-ads.txt holds the AdMob publisher ID (pub-9604204942576967).
 
 Addresses for the stores (once on GitHub Pages under the account "northpixelgames"):
 - Privacy policy: https://northpixelgames.github.io/kage/privacy.html
